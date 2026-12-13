@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UDYAN VIGYAN by Harsh — Learn Horticulture, Grow Your Future.</title>
+  <meta
+    name="description"
+    content="Prepare smarter for ICAR AIEEA PG Horticulture, ICAR JRF, and M.Sc. Horticulture entrance exams with quality notes, PYQs, MCQs, and mock tests by Harsh Kumar."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2314532d'/%3E%3Cpath d='M14 42c6-3 12-3 18 0 6-3 12-3 18 0v6c-6-3-12-3-18 0-6-3-12-3-18 0v-6z' fill='%23faf8f2'/%3E%3Cpath d='M32 41V22' stroke='%2386efac' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M32 29c-9 0-14-6-13-14 8 0 14 5 13 14z' fill='%234ade80'/%3E%3Cpath d='M32 25c9-1 14-7 13-15-8 0-14 6-13 15z' fill='%23bbf7d0'/%3E%3C/svg%3E"
+  />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-link" id="nav-brand-link" aria-label="Udyan Vigyan Home"></a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active" data-route="home">Home</a>
+        <a href="#materials" class="nav-link" data-route="materials">Study Materials</a>
+        <a href="#subjects" class="nav-link" data-route="subjects">Subjects (A–D)</a>
+        <a href="#pyqs" class="nav-link" data-route="pyqs">PYQs</a>
+        <a href="#mcqs" class="nav-link" data-route="mcqs">Practice MCQs</a>
+        <a href="#mock-tests" class="nav-link" data-route="mock-tests">Mock Tests</a>
+      </nav>
+
+      <div class="nav-actions" id="nav-actions"></div>
+
+      <button
+        class="mobile-menu-btn"
+        id="mobile-menu-btn"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <a href="#home" class="drawer-link" data-route="home">Home</a>
+      <a href="#materials" class="drawer-link" data-route="materials">Study Materials</a>
+      <a href="#subjects" class="drawer-link" data-route="subjects">Subjects (A–D)</a>
+      <a href="#pyqs" class="drawer-link" data-route="pyqs">Previous Year Questions</a>
+      <a href="#mcqs" class="drawer-link" data-route="mcqs">Daily Practice MCQs</a>
+      <a href="#mock-tests" class="drawer-link" data-route="mock-tests">Mock Test Series</a>
+      <div class="drawer-actions" id="drawer-actions"></div>
+    </div>
+  </header>
+
+  <main id="app-root" class="app-root"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div id="footer-logo"></div>
+        <p class="footer-tagline">Learn Horticulture, Grow Your Future.</p>
+        <p class="footer-copy">
+          Curated educational platform by <strong>Harsh Kumar</strong> for ICAR AIEEA PG Horticulture, ICAR JRF,
+          and M.Sc. Horticulture entrance aspirants across India.
+        </p>
+      </div>
+      <div>
+        <h4>Quick Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#materials">Study Materials</a></li>
+          <li><a href="#pyqs">Previous Year Questions</a></li>
+          <li><a href="#mcqs">Daily Practice MCQs</a></li>
+          <li><a href="#mock-tests">Mock Test Series</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Core Subjects</h4>
+        <ul class="footer-links">
+          <li><a href="#subjects/pomology">A. Pomology (Fruit Science)</a></li>
+          <li><a href="#subjects/olericulture">B. Olericulture (Vegetable Science)</a></li>
+          <li><a href="#subjects/floriculture">C. Floriculture & Landscaping</a></li>
+          <li><a href="#subjects/spices-plantation">D. Spices & Plantation Crops</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect with Harsh</h4>
+        <ul class="footer-links">
+          <li><a href="#contact">Send a Message</a></li>
+          <li><a href="mailto:harsh@udyanvigyan.in">harsh@udyanvigyan.in</a></li>
+          <li><span class="footer-badge">ICAR AIEEA PG • JRF • SRF</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 UDYAN VIGYAN by Harsh Kumar. All rights reserved.</span>
+      <span>Built for Agriculture & Horticulture Scholars</span>
+    </div>
+  </footer>
+
+  <!-- Auth Modal -->
+  <div class="modal-backdrop" id="auth-modal" hidden>
+    <div class="modal-card modal-sm" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+      <button class="modal-close" id="auth-modal-close" type="button" aria-label="Close">×</button>
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-auth-tab="login" type="button">Student / Admin Login</button>
+        <button class="auth-tab" data-auth-tab="register" type="button">Create Student Account</button>
+      </div>
+      <div id="auth-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- PDF Preview Modal -->
+  <div class="modal-backdrop" id="preview-modal" hidden>
+    <div class="modal-card modal-xl" role="dialog" aria-modal="true" aria-labelledby="preview-title">
+      <div class="modal-header-bar">
+        <div>
+          <h3 id="preview-title">Resource Preview</h3>
+          <p id="preview-subtitle" class="muted-text"></p>
+        </div>
+        <div class="modal-header-actions">
+          <a id="preview-download-btn" class="btn btn-primary btn-sm" href="#" target="_blank" rel="noopener">Download File</a>
+          <button class="modal-close-inline" id="preview-modal-close" type="button" aria-label="Close preview">×</button>
+        </div>
+      </div>
+      <div class="preview-frame-wrap" id="preview-frame-wrap"></div>
+    </div>
+  </div>
+
+  <!-- Mock Test Simulator Modal -->
+  <div class="modal-backdrop" id="test-modal" hidden>
+    <div class="modal-card modal-full" role="dialog" aria-modal="true" aria-labelledby="test-runner-title">
+      <div id="test-runner-container"></div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script src="/js/logo.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/quiz.js"></script>
+  <script src="/js/admin.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
